@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>RS Wedding Planners – Text-only Logos</title>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@1,500;1,600&family=Noto+Serif+Tamil:wght@600;700&family=Poppins:wght@300;400&display=swap" rel="stylesheet" />
+<style>
+  body { margin: 0; font-family: Poppins, sans-serif; background: #1d1a17; color: #ddd; padding: 36px; }
+  h1 { font-family: Cinzel, serif; color: #f0d77a; font-weight: 400; letter-spacing: 3px; margin: 0 0 6px; }
+  .lead { margin: 0 0 28px; opacity: .7; }
+  .head { display: flex; align-items: center; gap: 12px; margin: 0 0 12px; }
+  .head b { background: #d4af37; color: #1a1205; width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center; font-family: Cinzel, serif; }
+  .head h2 { font-family: Cinzel, serif; font-weight: 600; color: #f0d77a; margin: 0; font-size: 1.2rem; letter-spacing: 2px; }
+  .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-bottom: 30px; }
+  .tile { border-radius: 10px; display: grid; place-items: center; padding: 28px; min-height: 220px; }
+  .tile svg { width: 100%; max-width: 520px; height: auto; }
+  .dark { background: #0c0a09; border: 1px solid rgba(212,175,55,.25); }
+  .light { background: #fbf5e6; }
+</style>
+</head>
+<body>
+  <h1>Text-only Logos</h1>
+  <p class="lead">Words only — no emblem. Each style shown in gold (for dark backgrounds) and maroon (for light backgrounds, print &amp; invitations).</p>
+  <div id="list"></div>
+<script>
+  let n = 0;
+  const inline = async (el, src) => {
+    let t = await (await fetch(src)).text();
+    const i = n++;
+    t = t.replace(/id="([^"]+)"/g, `id="$1_${i}"`).replace(/url\(#([^)]+)\)/g, `url(#$1_${i})`);
+    el.insertAdjacentHTML('beforeend', t);
+  };
+  (async () => {
+    const list = await (await fetch('manifest.json')).json();
+    let idx = 1;
+    for (const m of list) {
+      const s = document.createElement('section');
+      s.innerHTML = `<div class="head"><b>${idx++}</b><h2>${m.name}</h2></div>
+        <div class="pair"><div class="tile dark"></div><div class="tile light"></div></div>`;
+      document.getElementById('list').appendChild(s);
+      await inline(s.querySelector('.dark'), `wordmark-${m.key}-dark.svg`);
+      await inline(s.querySelector('.light'), `wordmark-${m.key}-light.svg`);
+    }
+  })();
+</script>
+</body>
+</html>

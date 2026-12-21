@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 220" width="620" height="220" role="img" aria-label="RS Wedding Planners, Tiruchengode">
+  <defs>
+    <style>@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@600&amp;display=swap');</style>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff3c4"/>
+      <stop offset="0.35" stop-color="#f0d77a"/>
+      <stop offset="0.65" stop-color="#d4af37"/>
+      <stop offset="1" stop-color="#a07a1c"/>
+    </linearGradient>
+    <linearGradient id="goldH" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#a07a1c"/>
+      <stop offset="0.5" stop-color="#f6df8e"/>
+      <stop offset="1" stop-color="#a07a1c"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(10 10)">
+
+  <!-- Outer rings -->
+  <circle cx="100" cy="100" r="94" fill="none" stroke="url(#gold)" stroke-width="2.2"/>
+  <circle cx="100" cy="100" r="87" fill="none" stroke="url(#gold)" stroke-width="0.8"/>
+
+  <!-- Kolam dots around the ring -->
+  <g fill="#d4af37">
+    <circle cx="100" cy="9.5" r="1.6" transform="rotate(15 100 100)"/>
+    <circle cx="100" cy="9.5" r="1.6" transform="rotate(30 100 100)"/>
+    <circle cx="100" cy="9.5" r="1.6" transform="rotate(45 100 100)"/>
+    <circle cx="100" cy="9.5" r="1.6" transform="rotate(60 100 100)"/>
+    <circle cx="100" cy="9.5" r="1.6" transform="rotate(75 100 100)"/>
+    <circle cx="100" cy="9.5" r="1.6" transform="rotate(90 100 100)"/>
+    <circle cx="100" cy="9.5" r="1.6" transform="rotate(105 100 100)"/>
+    <circle cx="100" cy="9.5" r="1.6" transform="rotate(120 100 100)"/>
+    <circle cx="100" cy="9.5" r="1.6" transform="rotate(135 100 100)"/>
+    <circle cx="100" cy="9.5" r="1.6" transform="rotate(150 100 100)"/>
+    <circle cx="100" cy="9.5" r="1.6" transform="rotate(165 100 100)"/>
+    <circle cx="100" cy="9.5" r="1.6" transform="rotate(180 100 100)"/>
+    <circle cx="100" cy="9.5" r="1.6" transform="rotate(195 100 100)"/>
+    <circle cx="100" cy="9.5" r="1.6" transform="rotate(210 100 100)"/>
+    <circle cx="100" cy="9.5" r="1.6" transform="rotate(225 100 100)"/>
+    <circle cx="100" cy="9.5" r="1.6" transform="rotate(240 100 100)"/>
+    <circle cx="100" cy="9.5" r="1.6" transform="rotate(255 100 100)"/>
+    <circle cx="100" cy="9.5" r="1.6" transform="rotate(270 100 100)"/>
+    <circle cx="100" cy="9.5" r="1.6" transform="rotate(285 100 100)"/>
+    <circle cx="100" cy="9.5" r="1.6" transform="rotate(300 100 100)"/>
+    <circle cx="100" cy="9.5" r="1.6" transform="rotate(315 100 100)"/>
+    <circle cx="100" cy="9.5" r="1.6" transform="rotate(330 100 100)"/>
+    <circle cx="100" cy="9.5" r="1.6" transform="rotate(345 100 100)"/>
+  </g>
+
+  <!-- Kalasam (sacred pot) crowning the arch -->
+  <g fill="url(#gold)">
+    <path d="M100 17 L102.2 24 L97.8 24 Z"/>
+    <ellipse cx="100" cy="27" rx="4.5" ry="2.4"/>
+    <path d="M92.5 31.5 Q92.5 29 100 29 Q107.5 29 107.5 31.5 Q109.5 37 100 39.5 Q90.5 37 92.5 31.5 Z"/>
+    <rect x="94" y="39" width="12" height="2.4" rx="1"/>
+  </g>
+
+  <!-- Temple / mandapam arch -->
+  <path d="M56 152 V100 Q56 66 100 46 Q144 66 144 100 V152" fill="none" stroke="url(#gold)" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M63 152 V101 Q63 72 100 54 Q137 72 137 101 V152" fill="none" stroke="url(#gold)" stroke-width="0.9"/>
+  <!-- pillar bases -->
+  <rect x="51" y="150" width="17" height="4" fill="url(#gold)"/>
+  <rect x="132" y="150" width="17" height="4" fill="url(#gold)"/>
+
+  <!-- RS monogram -->
+  <text x="100" y="121" text-anchor="middle" font-family="Cinzel, 'Trajan Pro', Georgia, 'Times New Roman', serif" font-weight="600" font-size="44" letter-spacing="1" fill="url(#gold)">RS</text>
+
+  <!-- Divider with diamond -->
+  <line x1="72" y1="136" x2="93" y2="136" stroke="#d4af37" stroke-opacity=".85" stroke-width="1"/>
+  <line x1="107" y1="136" x2="128" y2="136" stroke="#d4af37" stroke-opacity=".85" stroke-width="1"/>
+  <path d="M100 131.5 L104.5 136 L100 140.5 L95.5 136 Z" fill="#d4af37"/>
+
+  <!-- Mango-leaf pair at the base -->
+  <g fill="none" stroke="url(#gold)" stroke-width="1.4">
+    <path d="M100 172 Q86 172 78 162 Q90 160 100 172 Z"/>
+    <path d="M100 172 Q114 172 122 162 Q110 160 100 172 Z"/>
+  </g>
+  <circle cx="100" cy="173" r="2.2" fill="#d4af37"/>
+</g>
+  <text x="240" y="104" font-family="Cinzel, &apos;Trajan Pro&apos;, Georgia, serif" font-weight="600" font-size="44" letter-spacing="5" fill="url(#gold)">RS WEDDING</text>
+  <text x="240" y="148" font-family="Cinzel, &apos;Trajan Pro&apos;, Georgia, serif" font-weight="600" font-size="30" textLength="341" lengthAdjust="spacing" fill="url(#gold)">PLANNERS</text>
+  <line x1="240" y1="168" x2="401.5" y2="168" stroke="#d4af37" stroke-opacity=".85" stroke-width="1"/>
+  <path d="M410.5 163.5 L415 168 L410.5 172.5 L406 168 Z" fill="#d4af37"/>
+  <line x1="419.5" y1="168" x2="581" y2="168" stroke="#d4af37" stroke-opacity=".85" stroke-width="1"/>
+  <text x="240" y="194" font-family="Cinzel, &apos;Trajan Pro&apos;, Georgia, serif" font-size="13" textLength="341" lengthAdjust="spacing" fill="#d4af37">TIRUCHENGODE · TAMIL NADU</text>
+</svg>

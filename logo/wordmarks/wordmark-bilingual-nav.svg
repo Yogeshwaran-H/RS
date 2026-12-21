@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 128" width="560" height="128" role="img" aria-label="RS Wedding Planners – ஆர்.எஸ் திருமண ஏற்பாடுகள்">
+  <defs><style>@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&amp;family=Noto+Serif+Tamil:wght@700&amp;display=swap');</style><linearGradient id="wgold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff3c4"/><stop offset=".35" stop-color="#f0d77a"/><stop offset=".7" stop-color="#d4af37"/><stop offset="1" stop-color="#a07a1c"/></linearGradient></defs>
+  <text x="4" y="102" font-family="Cinzel, 'Trajan Pro', Georgia, serif" font-weight="700" font-size="100" letter-spacing="4" fill="url(#wgold)">RS</text>
+  <text x="200" y="56" font-family="Cinzel, 'Trajan Pro', Georgia, serif" font-weight="600" font-size="33" textLength="352" lengthAdjust="spacing" fill="url(#wgold)">WEDDING PLANNERS</text>
+  <text x="200" y="102" font-family="'Noto Serif Tamil', 'Nirmala UI', 'Latha', serif" font-weight="700" font-size="29" textLength="352" lengthAdjust="spacingAndGlyphs" fill="url(#wgold)">ஆர்.எஸ் திருமண ஏற்பாடுகள்</text>
+</svg>

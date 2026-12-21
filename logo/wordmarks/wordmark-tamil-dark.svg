@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 230" width="600" height="230" role="img" aria-label="RS Wedding Planners, Tiruchengode">
+  <defs><style>@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&amp;family=Cormorant+Garamond:ital,wght@1,500;1,600&amp;family=Noto+Serif+Tamil:wght@600;700&amp;display=swap');</style><linearGradient id="wgold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff3c4"/><stop offset=".35" stop-color="#f0d77a"/><stop offset=".7" stop-color="#d4af37"/><stop offset="1" stop-color="#a07a1c"/></linearGradient></defs>
+  <text x="300" y="100" text-anchor="middle" font-family="'Noto Serif Tamil', 'Nirmala UI', 'Latha', serif" font-weight="700" font-size="72" fill="url(#wgold)">ஆர்.எஸ்</text>
+  <text x="300" y="152" text-anchor="middle" font-family="'Noto Serif Tamil', 'Nirmala UI', 'Latha', serif" font-weight="600" font-size="30" fill="url(#wgold)">திருமண ஏற்பாடுகள்</text>
+  <text x="300" y="196" text-anchor="middle" font-family="Cinzel, 'Trajan Pro', Georgia, serif" font-weight="600" font-size="13.5" textLength="420" lengthAdjust="spacing" fill="#d4af37">RS WEDDING PLANNERS · TIRUCHENGODE</text>
+</svg>

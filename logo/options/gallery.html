@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>RS Wedding Planners – Five Logo Options</title>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Noto+Serif+Tamil:wght@700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet" />
+<style>
+  body { margin: 0; font-family: Poppins, sans-serif; background: #1d1a17; color: #ddd; padding: 36px; }
+  h1 { font-family: Cinzel, serif; color: #f0d77a; font-weight: 400; letter-spacing: 3px; margin: 0 0 6px; }
+  .lead { margin: 0 0 30px; opacity: .7; }
+  .card { display: grid; grid-template-columns: 1.7fr 1fr; gap: 18px; margin-bottom: 28px; }
+  .head { grid-column: 1 / -1; display: flex; align-items: baseline; gap: 14px; }
+  .head b { background: #d4af37; color: #1a1205; width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center; font-family: Cinzel, serif; font-size: 1.1rem; flex-shrink: 0; }
+  .head h2 { font-family: Cinzel, serif; font-weight: 600; color: #f0d77a; margin: 0; font-size: 1.3rem; letter-spacing: 2px; }
+  .head p { margin: 0; opacity: .75; font-size: .9rem; }
+  .tile { border-radius: 10px; display: grid; place-items: center; padding: 26px; min-height: 230px; border: 1px solid rgba(212,175,55,.22); }
+  .full svg { width: 100%; max-width: 600px; height: auto; }
+  .sizes { display: flex; align-items: end; gap: 22px; }
+  .sizes div { display: grid; justify-items: center; gap: 6px; font-size: 11px; opacity: .85; }
+  .alt { background: #2a2420; }
+</style>
+</head>
+<body>
+  <h1>Five Logo Options — Tamil Tradition</h1>
+  <p class="lead">Each logo has a full version (emblem + Tamil &amp; English name) and the emblem alone at 140px, 64px and 32px.</p>
+  <div id="list"></div>
+<script>
+  const inline = async (el, src, i) => {
+    let t = await (await fetch(src)).text();
+    t = t.replace(/id="([^"]+)"/g, `id="$1_${i}"`).replace(/url\(#([^)]+)\)/g, `url(#$1_${i})`);
+    el.insertAdjacentHTML('beforeend', t);
+    const s = el.querySelector('svg'); if (el.dataset.size) { s.style.width = s.style.height = el.dataset.size + 'px'; }
+  };
+  (async () => {
+    const list = await (await fetch('manifest.json')).json();
+    let n = 0;
+    for (const L of list) {
+      const card = document.createElement('section');
+      card.className = 'card';
+      card.innerHTML = `
+        <div class="head"><b>${L.key.toUpperCase()}</b><div><h2>${L.name}</h2><p>${L.note}</p></div></div>
+        <div class="tile full" style="background:${L.tile}"></div>
+        <div class="tile alt"><div class="sizes">
+          <div><span data-size="140"></span>140px</div><div><span data-size="64"></span>64px</div><div><span data-size="32"></span>32px</div>
+        </div></div>`;
+      document.getElementById('list').appendChild(card);
+      await inline(card.querySelector('.full'), `logo-${L.key}.svg`, n++);
+      for (const s of card.querySelectorAll('[data-size]')) await inline(s, `logo-${L.key}-mark.svg`, n++);
+    }
+  })();
+</script>
+</body>
+</html>

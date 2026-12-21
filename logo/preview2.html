@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>RS Wedding Planners – Logo 2 (Tamil tradition)</title>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Noto+Serif+Tamil:wght@700&family=Poppins:wght@300;400&display=swap" rel="stylesheet" />
+<style>
+  body { margin: 0; font-family: Poppins, sans-serif; background: #1d1a17; color: #ccc; padding: 36px; }
+  h1 { font-family: Cinzel, serif; color: #f0d77a; font-weight: 400; letter-spacing: 3px; margin: 0 0 6px; }
+  p.lead { margin: 0 0 26px; opacity: .7; }
+  .row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; margin-bottom: 22px; }
+  .tile { border-radius: 10px; padding: 34px 24px 24px; display: grid; place-items: center; min-height: 300px; position: relative; }
+  .tile small { position: absolute; left: 14px; top: 10px; font-size: 12px; letter-spacing: 1px; opacity: .65; }
+  .dark { background: #0c0a09; border: 1px solid rgba(212,175,55,.25); }
+  .cream { background: #f7f0e3; color: #6b5a3a; }
+  .full svg { width: 100%; max-width: 340px; height: auto; }
+  .mark svg { width: 230px; height: 230px; }
+  .sizes { display: flex; align-items: end; gap: 26px; }
+  .sizes div { display: grid; justify-items: center; gap: 8px; font-size: 11px; }
+  .compare { grid-template-columns: 1fr 1fr; }
+  .compare .tile { min-height: 220px; }
+  .compare svg { width: 170px; height: 170px; }
+</style>
+</head>
+<body>
+  <h1>Logo 2 — Tamil Nadu Tradition</h1>
+  <p class="lead">Raja gopuram · kuthu vilakku lamps · mavilai thoranam · lotus · pulli kolam dots · Tamil name</p>
+  <div class="row">
+    <div class="tile dark full" data-src="logo2.svg"><small>Full logo · on black</small></div>
+    <div class="tile cream full" data-src="logo2-light.svg"><small>Full logo · on ivory (print, invitations)</small></div>
+    <div class="tile dark mark" data-src="logo2-mark.svg"><small>Emblem</small></div>
+  </div>
+  <div class="row compare">
+    <div class="tile dark"><small>Small sizes</small>
+      <div class="sizes">
+        <div><span class="s" data-src="logo2-mark.svg" style="width:120px;height:120px;display:block"></span>120px</div>
+        <div><span class="s" data-src="logo2-mark.svg" style="width:64px;height:64px;display:block"></span>64px</div>
+        <div><span class="s" data-src="logo2-mark.svg" style="width:32px;height:32px;display:block"></span>32px</div>
+      </div>
+    </div>
+    <div class="tile dark"><small>Compare: Logo 1 (current) vs Logo 2</small>
+      <div class="sizes">
+        <div><span class="s" data-src="logo-mark.svg" style="width:150px;height:150px;display:block"></span>Logo 1</div>
+        <div><span class="s" data-src="logo2-mark.svg" style="width:150px;height:150px;display:block"></span>Logo 2</div>
+      </div>
+    </div>
+  </div>
+<script>
+  // Inline the SVGs (so page fonts apply) and give every copy unique ids
+  document.querySelectorAll('[data-src]').forEach(async (el, i) => {
+    let txt = await (await fetch(el.dataset.src)).text();
+    txt = txt.replace(/id="([^"]+)"/g, `id="$1_${i}"`).replace(/url\(#([^)]+)\)/g, `url(#$1_${i})`);
+    el.insertAdjacentHTML('beforeend', txt);
+    if (el.classList.contains('s')) { const s = el.querySelector('svg'); s.style.width = '100%'; s.style.height = '100%'; }
+  });
+</script>
+</body>
+</html>
